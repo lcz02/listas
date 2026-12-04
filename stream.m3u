@@ -46,6 +46,10 @@ https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
 #EXTINF:-1 tvg-logo="", AR | Quiero musica
 https://www.youtube.com/@quieromusicatv/live
 
+#EXTINF:-1 tvg-logo="", PY | Telefuturo
+#EXTVLCOPT:http-referrer=https://www.telefuturo.com.py/
+https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion
+
 # ------------------------------------------------
 
 # -------------- Peliculas ---------------------
