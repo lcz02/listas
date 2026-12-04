@@ -4,21 +4,20 @@ version = 1
 [[channels]]
 id = "america-tv"
 name = "América TV"
-group = ""
+group = "Aire"
 logo = ""
 
 [channels.source]
 type = "google_dai_live"
 event_id = "OY2i_lL4SMyXE5Zaj4ULEg"
-protocol = "hls"
 referer = "https://vmf.edge-apps.net/"
 
 [[channels]]
 id = "quiero-musica"
-name = "Quiero musica tv"
-group = ""
+name = "Quiero Música TV"
+group = "Música"
 logo = ""
 
 [channels.source]
-type = "youtube"
+type = "youtube_live"
 url = "https://www.youtube.com/@quieromusicatv/live"
