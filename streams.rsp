@@ -25,7 +25,7 @@ url = "https://www.youtube.com/@quieromusicatv/live"
 [[channels]]
 id = "telefe"
 name = "Telefe"
-group = "Aire"
+group = ""
 
 [channels.source]
 type = "telefe_live"
