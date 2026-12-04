@@ -6,7 +6,7 @@
 
 # -------------- Tradicional ---------------------
 
-#EXTINF:-1 tvg-logo="",America TV (720p)
+#EXTINF:-1 tvg-logo="",America TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
@@ -35,9 +35,7 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
 #EXTINF:-1 tvg-logo="", AR | Tyc Sports
-#EXTVLCOPT:http-referrer=https://www.tycsports.com/
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
-##https://live-04-11-tyc24.vodgc.net/tyc24/index.m3u8
 
 #EXTINF:-1 tvg-logo="", AR | Quiero musica
 https://www.youtube.com/@quieromusicatv/live
