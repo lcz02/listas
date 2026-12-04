@@ -21,3 +21,13 @@ logo = ""
 [channels.source]
 type = "youtube_live"
 url = "https://www.youtube.com/@quieromusicatv/live"
+
+[[channels]]
+id = "telefe"
+name = "Telefe"
+group = "Aire"
+
+[channels.source]
+type = "telefe_live"
+stream_id = "6a024684fd4ca6a938f3a118"
+referer = "https://mitelefe.com/telefe-en-vivo"
