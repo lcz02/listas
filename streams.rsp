@@ -31,3 +31,18 @@ group = ""
 type = "telefe_live"
 stream_id = "6a024684fd4ca6a938f3a118"
 referer = "https://mitelefe.com/telefe-en-vivo"
+
+format = "RSP"
+version = 1
+
+[[channels]]
+id = "chilevision"
+name = "Chilevisión"
+group = ""
+logo = ""
+
+[channels.source]
+type = "chilevision_live"
+player_url = "https://rudo.video/live/chv"
+referer = "https://www.chilevision.cl/senal-online"
+proxy_group = "chile"
